@@ -224,8 +224,8 @@ export function createAppServer({ db = createDatabase(), env = process.env, dara
         if(resultCode===0){const paymentMeta=JSON.parse(payment.metadata_json||'{}'),expectedPhone=paymentMeta.phone||normalizeKenyanPhone(payment.customer_phone);if(Math.round(amount*100)!==payment.amount_cents||phone!==expectedPhone)return json(res,409,{error:'Callback amount or phone does not match'});tx(db,()=>applyPaymentSuccess(db,payment.id,callback.CheckoutRequestID,b));audit(db,null,'payment.confirmed','payment',payment.id,{provider:'daraja'});}else{tx(db,()=>markPaymentFailure(db,payment.id,{provider:'daraja',resultCode,resultDescription:callback.ResultDesc||''}));}
         return json(res,200,{ResultCode:0,ResultDesc:'Accepted'});
       }
-      if(method==='GET'&&['/','/index.html','/styles.css','/dashboard.css','/app.js'].includes(path)){
-        const file=path==='/'?'index.html':path.slice(1),type=extname(file)==='.html'?'text/html; charset=utf-8':extname(file)==='.css'?'text/css; charset=utf-8':'text/javascript; charset=utf-8';const body=readFileSync(resolve(root,file));res.writeHead(200,{'content-type':type,'cache-control':file==='index.html'?'no-store':'public, max-age=300'});return res.end(body);
+      if(method==='GET'&&['/','/index.html','/styles.css','/dashboard.css','/app.js','/favicon.svg'].includes(path)){
+        const file=path==='/'?'index.html':path.slice(1),type=extname(file)==='.html'?'text/html; charset=utf-8':extname(file)==='.css'?'text/css; charset=utf-8':extname(file)==='.svg'?'image/svg+xml':'text/javascript; charset=utf-8';const body=readFileSync(resolve(root,file));res.writeHead(200,{'content-type':type,'cache-control':file==='index.html'?'no-store':'public, max-age=300'});return res.end(body);
       }
       return json(res,404,{error:'Not found'});
     }catch(error){const status=Number(error.status)||500;if(status>=500)console.error(JSON.stringify({level:'error',message:error.message,path,method,requestId:req.headers['x-request-id']||null}));if(!res.headersSent)json(res,status,{error:status>=500?'Request could not be completed':error.message});else res.end();}
