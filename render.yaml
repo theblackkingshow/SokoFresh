@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: sokofresh
+    runtime: node
+    plan: 0.5c-512mb
+    region: singapore
+    buildCommand: npm test
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    disk:
+      name: sokofresh-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: 24.22.1
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: DATABASE_PATH
+        value: /var/data/sokofresh.sqlite
+      - key: BOOTSTRAP_ADMIN_EMAIL
+        sync: false
+      - key: BOOTSTRAP_ADMIN_PASSWORD
+        generateValue: true
+      - key: BOOTSTRAP_ADMIN_PHONE
+        sync: false
+      - key: DARAJA_ENV
+        value: sandbox
+      - key: PESAPAL_ENV
+        value: sandbox

@@ -1,0 +1,10 @@
+.env
+.env.*.local
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+coverage/
+test-results/
+playwright-report/
+node_modules/
+npm-debug.log*

@@ -1,0 +1,12 @@
+{
+  "name": "sokofresh",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test",
+    "test:watch": "node --test --watch"
+  },
+  "engines": { "node": ">=24.0.0 <25.0.0" }
+}

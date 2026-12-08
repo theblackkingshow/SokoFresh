@@ -1,0 +1,350 @@
+{
+  "categories": [
+    [
+      "All",
+      "✳"
+    ],
+    [
+      "Fruits",
+      "🍊"
+    ],
+    [
+      "Vegetables",
+      "🥬"
+    ],
+    [
+      "Dairy & eggs",
+      "🥚"
+    ],
+    [
+      "Bakery",
+      "🥖"
+    ],
+    [
+      "Meat & fish",
+      "🐟"
+    ],
+    [
+      "Pantry",
+      "🫙"
+    ],
+    [
+      "Drinks",
+      "🥭"
+    ]
+  ],
+  "vendors": [
+    {
+      "id": "greenbasket",
+      "name": "Green Basket",
+      "type": "Farm fresh produce",
+      "rating": "4.9",
+      "emoji": "🌱",
+      "image": "photo-1542838132-92c53300491e"
+    },
+    {
+      "id": "mama-njeri",
+      "name": "Mama Njeri’s Farm",
+      "type": "Organic vegetables",
+      "rating": "4.9",
+      "emoji": "🥬",
+      "image": "photo-1518977676601-b53f82aba655"
+    },
+    {
+      "id": "sunrise",
+      "name": "Sunrise Dairy",
+      "type": "Milk, eggs & more",
+      "rating": "4.8",
+      "emoji": "🥛",
+      "image": "photo-1563636619-e9143da7973b"
+    },
+    {
+      "id": "oven",
+      "name": "The Daily Oven",
+      "type": "Freshly baked",
+      "rating": "4.9",
+      "emoji": "🥐",
+      "image": "photo-1509440159596-0249088772ff"
+    },
+    {
+      "id": "butchery",
+      "name": "Karibu Butchery",
+      "type": "Quality meat & fish",
+      "rating": "4.7",
+      "emoji": "🥩",
+      "image": "photo-1607623814075-e51df1bdc82f"
+    },
+    {
+      "id": "coast",
+      "name": "Coast to City",
+      "type": "Tropical fruits",
+      "rating": "4.8",
+      "emoji": "🥭",
+      "image": "photo-1553279768-865429fa0078"
+    },
+    {
+      "id": "pantry",
+      "name": "The Good Pantry",
+      "type": "Everyday essentials",
+      "rating": "4.8",
+      "emoji": "🫙",
+      "image": "photo-1604719312566-8912e9c8a213"
+    },
+    {
+      "id": "juicery",
+      "name": "Mango Tree Juicery",
+      "type": "Juices & smoothies",
+      "rating": "4.9",
+      "emoji": "🥤",
+      "image": "photo-1546173159-315724a31696"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Sweet mangoes",
+      "unit": "3 pieces",
+      "price": 180,
+      "category": "Fruits",
+      "vendor": "coast",
+      "image": "photo-1553279768-865429fa0078",
+      "badge": "In season",
+      "rating": "4.8"
+    },
+    {
+      "id": 2,
+      "name": "Avocados",
+      "unit": "4 pieces",
+      "price": 160,
+      "category": "Fruits",
+      "vendor": "greenbasket",
+      "image": "photo-1523049673857-eb18f1d7b578",
+      "badge": "Farm fresh",
+      "rating": "4.9"
+    },
+    {
+      "id": 3,
+      "name": "Strawberries",
+      "unit": "250 g punnet",
+      "price": 320,
+      "category": "Fruits",
+      "vendor": "greenbasket",
+      "image": "photo-1464965911861-746a04b4bca6",
+      "rating": "5.0"
+    },
+    {
+      "id": 4,
+      "name": "Tree tomatoes",
+      "unit": "500 g",
+      "price": 150,
+      "category": "Fruits",
+      "vendor": "coast",
+      "image": "photo-1546094096-0df4bcaaa337",
+      "rating": "4.7"
+    },
+    {
+      "id": 5,
+      "name": "Baby spinach",
+      "unit": "1 bunch",
+      "price": 90,
+      "category": "Vegetables",
+      "vendor": "mama-njeri",
+      "image": "photo-1576045057995-568f588f82fb",
+      "badge": "Organic",
+      "rating": "4.8"
+    },
+    {
+      "id": 6,
+      "name": "Vine tomatoes",
+      "unit": "1 kg",
+      "price": 140,
+      "category": "Vegetables",
+      "vendor": "mama-njeri",
+      "image": "photo-1546094096-0df4bcaaa337",
+      "rating": "4.9"
+    },
+    {
+      "id": 7,
+      "name": "Rainbow carrots",
+      "unit": "500 g",
+      "price": 110,
+      "category": "Vegetables",
+      "vendor": "greenbasket",
+      "image": "photo-1445282768818-728615cc910a",
+      "rating": "5.0"
+    },
+    {
+      "id": 8,
+      "name": "Red onions",
+      "unit": "1 kg",
+      "price": 130,
+      "category": "Vegetables",
+      "vendor": "mama-njeri",
+      "image": "photo-1508747703725-719777637510",
+      "rating": "4.7"
+    },
+    {
+      "id": 9,
+      "name": "Free-range eggs",
+      "unit": "Tray of 15",
+      "price": 360,
+      "category": "Dairy & eggs",
+      "vendor": "sunrise",
+      "image": "photo-1506976785307-8732e854ad03",
+      "badge": "Farm fresh",
+      "rating": "4.8"
+    },
+    {
+      "id": 10,
+      "name": "Fresh whole milk",
+      "unit": "1 litre",
+      "price": 100,
+      "category": "Dairy & eggs",
+      "vendor": "sunrise",
+      "image": "photo-1563636619-e9143da7973b",
+      "rating": "4.9"
+    },
+    {
+      "id": 11,
+      "name": "Natural yoghurt",
+      "unit": "500 ml",
+      "price": 220,
+      "category": "Dairy & eggs",
+      "vendor": "sunrise",
+      "image": "photo-1488477181946-6428a0291777",
+      "rating": "5.0"
+    },
+    {
+      "id": 12,
+      "name": "Creamy butter",
+      "unit": "250 g",
+      "price": 290,
+      "category": "Dairy & eggs",
+      "vendor": "sunrise",
+      "image": "photo-1589985270826-4b7bb135bc9d",
+      "rating": "4.7"
+    },
+    {
+      "id": 13,
+      "name": "Sourdough loaf",
+      "unit": "1 loaf",
+      "price": 380,
+      "category": "Bakery",
+      "vendor": "oven",
+      "image": "photo-1509440159596-0249088772ff",
+      "badge": "Baked today",
+      "rating": "4.8"
+    },
+    {
+      "id": 14,
+      "name": "Butter croissants",
+      "unit": "Pack of 4",
+      "price": 340,
+      "category": "Bakery",
+      "vendor": "oven",
+      "image": "photo-1555507036-ab1f4038808a",
+      "rating": "4.9"
+    },
+    {
+      "id": 15,
+      "name": "Banana bread",
+      "unit": "1 loaf",
+      "price": 420,
+      "category": "Bakery",
+      "vendor": "oven",
+      "image": "photo-1606101273945-e9eba8c1a65c",
+      "rating": "5.0"
+    },
+    {
+      "id": 16,
+      "name": "Cinnamon rolls",
+      "unit": "Pack of 4",
+      "price": 360,
+      "category": "Bakery",
+      "vendor": "oven",
+      "image": "photo-1509365465985-25d11c17e812",
+      "rating": "4.7"
+    },
+    {
+      "id": 17,
+      "name": "Chicken breast",
+      "unit": "500 g",
+      "price": 480,
+      "category": "Meat & fish",
+      "vendor": "butchery",
+      "image": "photo-1604503468506-a8da13d82791",
+      "rating": "4.8"
+    },
+    {
+      "id": 18,
+      "name": "Beef stew cuts",
+      "unit": "500 g",
+      "price": 520,
+      "category": "Meat & fish",
+      "vendor": "butchery",
+      "image": "photo-1607623814075-e51df1bdc82f",
+      "rating": "4.9"
+    },
+    {
+      "id": 19,
+      "name": "Tilapia fillet",
+      "unit": "500 g",
+      "price": 650,
+      "category": "Meat & fish",
+      "vendor": "butchery",
+      "image": "photo-1510130387422-82bed34b37e9",
+      "rating": "5.0"
+    },
+    {
+      "id": 20,
+      "name": "Tusker honey",
+      "unit": "500 g jar",
+      "price": 580,
+      "category": "Pantry",
+      "vendor": "pantry",
+      "image": "photo-1587049352846-4a222e784d38",
+      "rating": "4.7"
+    },
+    {
+      "id": 21,
+      "name": "Peanut butter",
+      "unit": "400 g jar",
+      "price": 390,
+      "category": "Pantry",
+      "vendor": "pantry",
+      "image": "photo-1589367920969-ab8e050bbb04",
+      "rating": "4.8"
+    },
+    {
+      "id": 22,
+      "name": "Kenyan coffee",
+      "unit": "250 g",
+      "price": 520,
+      "category": "Pantry",
+      "vendor": "pantry",
+      "image": "photo-1559056199-641a0ac8b55e",
+      "rating": "4.9"
+    },
+    {
+      "id": 23,
+      "name": "Mango passion juice",
+      "unit": "500 ml",
+      "price": 220,
+      "category": "Drinks",
+      "vendor": "juicery",
+      "image": "photo-1546173159-315724a31696",
+      "badge": "Made fresh",
+      "rating": "5.0"
+    },
+    {
+      "id": 24,
+      "name": "Sugarcane juice",
+      "unit": "500 ml",
+      "price": 180,
+      "category": "Drinks",
+      "vendor": "juicery",
+      "image": "photo-1513558161293-cdaf765edfd7",
+      "rating": "4.7"
+    }
+  ]
+}
