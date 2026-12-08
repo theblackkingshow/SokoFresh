@@ -1,6 +1,6 @@
 # SokoFresh
 
-SokoFresh is a Nairobi multi-shop grocery marketplace. The project now includes a Node.js HTTP API with SQLite persistence alongside the responsive storefront. It retains 8 sample shops and 24 sample products, and uses server-side sessions, prices, inventory, orders, checkout fees, seller authorization, and payment confirmation.
+SokoFresh is a Kenya-wide multi-shop grocery marketplace prototype. The project now includes a Node.js HTTP API with SQLite persistence alongside the responsive storefront. It retains 8 sample shops and 24 sample products, and uses server-side sessions, prices, inventory, orders, checkout fees, seller authorization, and payment confirmation.
 
 ## Requirements and startup
 
@@ -21,6 +21,7 @@ For a persistent single-instance container deployment, see the Docker Compose st
 ## Current functionality
 
 - Searchable, filterable sample catalog and basket.
+- Checkout accepts Kenyan addresses and device coordinates; customers and riders can open Google Maps directions for the destination.
 - Server-side customer registration/login and order history; the basket alone is stored in browser local storage.
 - Server-calculated prices, delivery/service fees, stock reservation, multi-shop fulfilments, and order idempotency.
 - Cash-on-delivery order creation.

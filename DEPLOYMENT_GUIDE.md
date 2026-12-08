@@ -57,3 +57,9 @@ For any internet-facing evaluation environment:
 - Use rolling deploys only after a PostgreSQL migration plan and compatibility checks exist. Current schema versioning is an in-code SQLite migration; there is no rollback migration or automated deployment pipeline.
 
 Do not accept live customer money or seller withdrawals on the current SQLite build. See `SECURITY_AUDIT.md` for release gates.
+
+## Vercel compatibility
+
+This release is not ready for Vercel production deployment. The API opens a local SQLite database (data/sokofresh.sqlite) and relies on persistent process state for rate limiting and payment provider tokens. Vercel functions do not provide the persistent local disk or single long-lived process this app assumes. Deploying it unchanged can lose accounts and orders and can make sessions or callbacks unreliable. Before deploying on Vercel, migrate persistence to managed PostgreSQL and move rate limiting/session state to shared services, then deploy the API as serverless functions or a supported long-running service. The current Render blueprint is the supported persistent single-instance evaluation path.
+
+The storefront accepts Kenyan delivery addresses and can launch Google Maps directions from a customer order or rider job. These links require an address with the town/county or a device location; the app does not yet track rider GPS in real time. Google Maps URLs launch navigation without embedding a billed Maps API.
